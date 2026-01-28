@@ -1,7 +1,7 @@
 const USERNAME = 'zaghokun';
 const textElement = document.getElementById('typewriter');
 const phrases = [
-    "Backend & AI Engineer", 
+    "Fullstack & AI Engineer", 
     "System Architect", 
     "Data Scientist",
     "LLM Integrator"

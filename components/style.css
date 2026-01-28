@@ -2,25 +2,27 @@
     font-family: 'Poppins', sans-serif;
 }
 
-/* === CUSTOM SCROLLBAR (Biar terlihat Hacker/Tech) === */
-::-webkit-scrollbar {
-    width: 8px;
+::-webkit-scrollbar, 
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px; 
 }
 
-::-webkit-scrollbar-track {
-    background: #111; /* Warna track gelap */
+::-webkit-scrollbar-track,
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #111; 
 }
 
-::-webkit-scrollbar-thumb {
-    background: #333; /* Warna handle */
+::-webkit-scrollbar-thumb,
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #333;
     border-radius: 4px;
 }
 
-::-webkit-scrollbar-thumb:hover {
-    background: #F8C660; /* Warna Primary saat di-hover */
+::-webkit-scrollbar-thumb:hover,
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #F8C660; 
 }
 
-/* Smooth Scrolling untuk navigasi */
 html {
     scroll-behavior: smooth;
 }
